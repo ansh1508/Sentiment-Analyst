@@ -1,0 +1,15 @@
+# Ignore dataset
+data/raw/
+
+# Ignore outputs
+outputs/
+
+# Ignore notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Large files
+*.csv
