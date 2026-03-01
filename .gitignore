@@ -11,5 +11,6 @@ outputs/
 __pycache__/
 *.pyc
 
-# Large files
-*.csv
+# System files
+.DS_Store
+Thumbs.db
